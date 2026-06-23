@@ -108,8 +108,65 @@ The landing page should include:
 - Newsletter
 - Contact section
 - Premium footer
+CMS
+
+Homepage
+
+About
+
+Contact
+
+FAQ
+
+Testimonials
+
+Partners
+
+Investment Plans
+
+Referral Program
+
+Terms
+
+Privacy Policy
+
+Cookie Policy
+
+Risk Disclosure
+
+Careers
+
+Announcements
+
+Footer
+
+Navigation
+
+SEO Settings
 
 Each section should have its own visual composition while remaining consistent with the overall design system.
+
+SEO
+
+Meta Titles
+
+Meta Descriptions
+
+Open Graph
+
+Twitter Cards
+
+Structured Data
+
+Sitemap
+
+Robots.txt
+
+Canonical URLs
+
+Favicon
+
+Social Images
 
 ---
 
@@ -390,6 +447,65 @@ Network management
 Default wallet
 
 QR generation
+
+Create Wallet
+
+Edit Wallet
+
+Delete Wallet
+
+Enable Wallet
+
+Disable Wallet
+
+Set Default Wallet
+
+Upload QR
+
+Manage Networks
+
+Minimum Deposit
+
+Maximum Deposit
+
+Maintenance Mode
+
+Maintenance Mode
+
+Enable/Disable Website
+
+Custom Maintenance Page
+
+Whitelist Admins
+
+Maintenance Countdown
+
+Announcement Banner
+
+
+Platform Settings
+
+Welcome Bonus
+
+Withdrawal Limits
+
+Investment Limits
+
+Referral Percentages
+
+Reward Amounts
+
+Trading Settings
+
+Exchange Rate Provider
+
+Email Settings
+
+SMS Settings (Future)
+
+Tawk.to Settings
+
+Company Information
 
 ---
 
@@ -899,6 +1015,104 @@ Separate business logic from controllers.
 Create reusable services, utilities, middleware, validators, and API layers.
 
 Write maintainable external CSS without UI frameworks.
+
+# PROJECT ARCHITECTURE
+
+Follow a modular and scalable architecture.
+
+Separate:
+
+Frontend
+
+Backend
+
+Database
+
+Assets
+
+Configuration
+
+Utilities
+
+Middleware
+
+Services
+
+Repositories
+
+Controllers
+
+Routes
+
+Validators
+
+Hooks
+
+Components
+
+Layouts
+
+Pages
+
+Contexts
+
+Constants
+
+Types
+
+The folder structure should support long-term scalability and maintenance.
+
+Use tasteful animations throughout the application including:
+
+- Fade
+- Slide
+- Scale
+- Floating elements
+- Number counters
+- Page transitions
+- Hover elevation
+- Button ripple effects
+- Loading shimmer
+- Scroll reveal
+
+Animations should enhance usability without reducing performance.
+
+The entire platform must be mobile-first and optimized for:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+No horizontal scrolling.
+
+Adaptive navigation.
+
+Touch-friendly controls.
+
+Responsive charts.
+
+Responsive tables with mobile layouts.
+
+CMS should allow administrators to edit pages, sections, images, buttons, statistics, testimonials, FAQs, partner logos, navigation menus, footer content, SEO metadata, and homepage banners without modifying source code.
+
+Every asynchronous operation must include:
+
+- Skeleton loaders
+- Loading spinners
+- Progress indicators
+- Empty states
+- Error states
+- Success animations
+- Retry actions
+
+Add error pages:
+
+* 401
+* 403
+* 404
+* 500
+* Maintenance Mode
 
 Avoid duplicated logic.
 
