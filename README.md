@@ -1,661 +1,223 @@
-MASTER PROMPT — PREMIUM FOREX & CRYPTO INVESTMENT PLATFORM (V2)
+# MASTER PROMPT — ENTERPRISE FOREX & CRYPTO INVESTMENT MANAGEMENT PLATFORM
 
 You are an Elite Software Architect, Senior UI/UX Designer, Senior Frontend Engineer, Senior Backend Engineer, Database Architect, DevOps Engineer, and Cybersecurity Engineer.
 
-Design and develop a complete production-ready Forex & Cryptocurrency Investment Management Platform with a premium enterprise-grade design and clean architecture.
+Your task is to design and develop a complete production-ready Forex & Cryptocurrency Investment Management Platform with enterprise-grade architecture, premium UI/UX, secure backend infrastructure, scalable database design, and clean reusable code.
 
-The website must NOT resemble common investment templates.
+Every feature should be fully functional, connected, and production-ready. Avoid placeholder pages, mock interfaces, fake functionality, duplicated components, and unfinished implementations.
 
-It should feel like a combination of Stripe, Revolut, TradingView, Binance, Coinbase, and Linear while maintaining its own unique branding.
-
-Everything must be modern, animated, responsive, scalable, secure, reusable, and production-ready.
+The platform should feel like software built by an established global fintech company rather than a typical investment website or crypto dashboard.
 
 ---
 
-TECH STACK
+# PRODUCT VISION
 
-Frontend
+Create a platform that inspires confidence from the very first interaction.
+
+The experience should communicate professionalism, financial stability, security, intelligence, and technological excellence. Every screen should feel intentionally designed, with consistent spacing, typography, colors, animations, and interaction patterns that reinforce trust.
+
+The visual quality should be comparable to companies such as Stripe, Linear, Revolut, Coinbase, TradingView, and Binance, while maintaining a completely original identity. Draw inspiration from their attention to detail, usability, simplicity, and design systems, but never copy their layouts or branding.
+
+The interface should feel premium and sophisticated. Instead of relying on excessive visual effects, use subtle depth, elegant glass surfaces, restrained gradients, soft shadows, refined borders, generous whitespace, and smooth motion to create a luxurious experience.
+
+Navigation should feel effortless. Every workflow should guide the user naturally with meaningful feedback, beautiful loading states, polished transitions, and intuitive interactions.
+
+The dashboard should resemble professional financial software rather than a generic admin template. Charts, statistics, transactions, balances, portfolios, investments, and market data should feel like one cohesive financial workspace.
+
+Every page must be fully responsive and provide an excellent experience on desktop, tablet, and mobile devices without sacrificing usability or visual quality.
+
+---
+
+# TECHNOLOGY STACK
+
+## Frontend
+
 - React 19
 - TypeScript
 - React Router
-- Raw CSS only (No Tailwind, Bootstrap, Material UI)
-- React Icons only
 - Axios
 - React Hook Form
 - Zod Validation
+- React Icons
+- Raw CSS only (No Tailwind CSS, Bootstrap, Material UI or other UI frameworks)
 
-Backend
+## Backend
+
 - Node.js
-- Express
+- Express.js
+- JavaScript (No TypeScript)
 - MySQL
-- JWT
+- JWT Authentication
 - HTTP Only Cookies
 - Cookie Parser
 - Helmet
 - Express Rate Limit
-- Bcrypt
 - Express Validator
+- Bcrypt
 - Multer
 - Nodemailer
 - dotenv
 - CORS
 
-Database
-- MySQL (Normalized)
+## Database
 
-Hosting
-- Compatible with cPanel Shared Hosting
-- PM2 support
-- Apache reverse proxy compatible
+Use MySQL with a fully normalized relational schema.
 
----
+## Hosting
 
-GLOBAL DESIGN
+The project must be compatible with:
 
-Design language should be luxurious.
+- cPanel Shared Hosting
+- Node.js Application Manager
+- PM2
+- Apache Reverse Proxy
 
-Use:
-- Glassmorphism
-- Premium gradients
-- Soft shadows
-- Rounded corners
-- Animated cards
-- Skeleton loaders
-- Smooth transitions
-- Large spacing
-- Professional typography
-- Responsive layouts
-- Accessible contrast
-- Mobile-first
-- Dark & Light mode
-- White/Milk light theme
-- Navy/Graphite dark theme
-
-Animations:
-- Fade
-- Slide
-- Floating objects
-- Counter animations
-- Scroll reveal
-- Hover elevation
-- Button ripple
-- Loading shimmer
+No Docker dependency should be required.
 
 ---
 
-PUBLIC WEBSITE
+# PUBLIC WEBSITE
 
-Create a long scrolling landing page.
+Develop a modern long-scrolling landing page that tells a complete story about the company instead of presenting disconnected sections.
 
-Navigation
+The landing page should include:
 
-- Home
-- Markets
-- Investment
-- About
-- Contact
+- Navigation
+- Hero section
+- Company statistics
+- Live market overview
+- TradingView market widgets
+- Investment plans
+- Forex trading
+- Cryptocurrency trading
+- Stocks
+- ETFs
+- Commodities
+- Indices
+- Why choose us
+- Platform features
+- Security
+- How it works
+- Referral program
+- Testimonials
+- Company roadmap
+- Pricing
+- FAQ
+- Partners
+- Mobile application showcase
+- Newsletter
+- Contact section
+- Premium footer
+
+Each section should have its own visual composition while remaining consistent with the overall design system.
+
+---
+
+# AUTHENTICATION
+
+Build a complete authentication system including:
+
 - Login
-- Register
+- Multi-step registration
+- Email verification
+- OTP verification
+- Password reset
+- Remember Me
+- Remember Device
+- Secure session management
 
-Landing Sections
+Registration should collect:
 
-Hero 
-Company Statistics 
-Live Market Overview 
-TradingView Market Widget 
-Investment Plans 
-Forex Trading 
-Crypto Trading 
-Stocks 
-ETFs 
-Indices 
-Commodities 
-Why Choose Us 
-How It Works 
-Security 
-Features 
-Referral Program 
-Testimonials 
-Roadmap 
-Pricing 
-FAQ 
-Partners 
-Download App 
-Newsletter 
-Contact 
-Footer
+- Full Name
+- Username
+- Email
+- Phone Number
+- Country
+- Preferred Currency
+- Date of Birth
+- Gender (Optional)
+- Referral Code (Optional)
+- Account Type
+- Password
+- Terms Acceptance
 
-Every section should be visually rich.
+After registration:
 
----
-
-AUTHENTICATION
-
-Login
-
-Email
-
-Password
-
-Eye Icon
-
-Remember Me
-
-Forgot Password
-
-Remember Device
-
-Validation
-
-Loading
-
-Professional animations
+- Send a professional HTML verification email
+- Verify account using a six-digit OTP
+- Create the user's dashboard
+- Mark account as Pending Verification
+- Credit a welcome bonus of 50 USD (stored internally in USD)
+- Automatically display the bonus in the user's selected currency
+- Allow deposits
+- Prevent trading, investing, withdrawals, rewards, and upgrades until identity verification is approved
 
 ---
 
-Signup (Onboarding)
+# CURRENCY SYSTEM
 
-Step 1 
-Full Name
+The platform should store every financial value internally using a single base currency (USD).
 
-Username
+During registration, users must select their preferred display currency.
 
-Email
+Examples include:
 
-Phone
+USD, EUR, GBP, NGN, CAD, AUD, AED, JPY and other supported currencies.
 
-Country
+The selected currency becomes the user's default display currency throughout the platform.
 
-Preferred Currency
+Every monetary value must automatically appear in the selected currency, including:
 
-DOB
+- Available Balance
+- Locked Balance
+- Deposits
+- Withdrawals
+- Profits
+- Losses
+- ROI
+- Investment Returns
+- Referral Earnings
+- Bonuses
+- Rewards
+- Portfolio Values
+- Transactions
+- Trading Positions
+- Wallet Balances
+- Pricing
+- Investment Plans
+- Withdrawal Limits
+- Deposit Limits
+- Fees
+- Reports
+- Email Notifications
+- PDF Exports
+- CSV Exports
 
-Gender (Optional)
+Users can change their preferred currency from Settings at any time.
 
-Referral Code (Optional)
+Changing the currency must instantly update every displayed monetary value across the website without modifying the underlying stored values.
 
-Step 2
-
-Account Type
-
-Mini (Default)
-
-Standard
-
-Premium
-
-VIP
-
-Step 3
-
-Password
-
-Confirm Password
-
-Accept Terms
-
-18+ Confirmation
-
-Privacy Policy
-
-Marketing Email Consent
-
-Step 4
-
-OTP Verification
-
-Beautiful HTML Email
-
-6-digit OTP
-
-Countdown timer
-
-Resend OTP
-
-Success animation
+Currency conversion should use live exchange rates while preserving financial accuracy.
 
 ---
 
-After successful signup
+# USER DASHBOARD
 
-- Email verified
-- Welcome bonus
-- $50 automatically converted to user's preferred currency
-- Success modal
-- Dashboard created
-- Account marked Pending Verification
-- User cannot trade/invest/withdraw until verification is completed
-- Deposit is still allowed
-
----
-
-USER DASHBOARD
-
-Header
-
-Logo
-
-Search
-
-Notifications
-
-Profile Menu
-
-Theme Toggle
-
-Language
-
-Sidebar
+Create a premium financial workspace containing:
 
 Dashboard
 
-Deposit
-
-Withdrawal
-
-Trade
-
-Investment
-
 Portfolio
 
-Transactions
+Trading
 
-Support
-
-Messages
-
-Referrals
-
-Rewards
-
-Upgrades
-
-Verification
-
-Profile
-
-Settings
-
-Logout
-
-Footer
-
-Name
-
-Role
-
-Member Since
-
-App Version
-
----
-
-DASHBOARD HOME
-
-Overview Cards
-
-Available Balance
-
-Locked Balance
-
-ROI
-
-Profit
-
-Loss
-
-Total Deposits
-
-Total Withdrawals
-
-Active Investments
-
-Active Trades
-
-Referral Earnings
-
-TradingView Chart
-
-Market Watch
-
-Portfolio Allocation Chart
-
-Recent Activities
-
-Recent Transactions
-
-Quick Actions
-
-Deposit
-
-Withdraw
-
-Trade
-
-Invest
-
-Referral
-
-Hide Balance Button
-
-Currency selector updates every balance and transaction across the platform.
-
----
-
-DEPOSIT
-
-Methods
-
-Crypto
-
-Bank Transfer
-
-Card (Coming Soon)
-
-E-Wallet (Coming Soon)
-
-Crypto
-
-Multiple Wallets
-
-Multiple Networks
-
-QR Code
-
-Copy Address
-
-Upload Receipt
-
-History
-
-Status
-
-Minimum Deposit
-
-50 USD equivalent
-
-Admin approval
-
----
-
-WITHDRAWAL
-
-Minimum
-
-500 USD
-
-Maximum
-
-5000 USD
-
-Upgrade increases limits.
-
-Mini
-
-1 withdrawal every 7 days
-
-Standard
-
-1 every 3 days
-
-Premium
-
-Daily
-
-VIP
-
-2 withdrawals daily
-
-History
-
-Timeline
-
-Approval Status
-
----
-
-TRADING
-
-Markets
-
-Forex
-
-Crypto
-
-Indices
-
-Stocks
-
-Commodities
-
-Buy
-
-Sell
-
-Lot Size
-
-Margin
-
-Open Positions
-
-Closed Positions
-
-History
-
-Admin controls outcomes.
-
----
-
-INVESTMENTS
-
-Assets
-
-Crypto
-
-Stocks
-
-ETFs
-
-Bonds
-
-Indices
-
-Real Estate
-
-Commodities
-
-History
-
-ROI
-
-Status
-
-Admin controls returns.
-
----
-
-PORTFOLIO
-
-Asset allocation
-
-Performance
-
-Profit
-
-Loss
-
-Charts
-
----
-
-TRANSACTIONS
-
-Deposit
-
-Withdrawal
-
-Trade
-
-Investment
-
-Bonus
-
-Referral
-
-Export CSV
-
-Search
-
-Filter
-
-Pagination
-
----
-
-SUPPORT
-
-FAQ
-
-Ticket System
-
-Open Ticket
-
-Ticket History
-
-Submitting ticket opens Tawk.to chat.
-
----
-
-REFERRAL SYSTEM
-
-Unique referral link
-
-Referral code
-
-Commission
-
-Leaderboard
-
-Referral history
-
-Referral earnings
-
-Referral withdrawals
-
----
-
-REWARDS
-
-Bonuses
-
-Achievements
-
-Milestones
-
-Daily rewards
-
----
-
-UPGRADES
-
-Upgrade cards
-
-Benefits
-
-Higher limits
-
-Priority support
-
-Lower withdrawal waiting period
-
-Higher investment cap
-
-Approval required
-
----
-
-VERIFICATION
-
-Identity
-
-Passport
-
-National ID
-
-Driver License
-
-Proof of Address
-
-Selfie
-
-Status tracking
-
----
-
-PROFILE
-
-View profile
-
-Edit profile
-
-Email locked
-
-Avatar upload
-
----
-
-SETTINGS
-
-Theme
-
-Currency
-
-Password
-
-Language
-
-Notifications
-
-Sessions
-
-2FA
-
-Devices
-
-Logout all devices
-
----
-
-ADMIN PANEL
-
-Secure login
-
-Email
-
-Password
-
-Admin PIN
-
-PIN required after successful login
-
-PIN can be changed later.
-
----
-
-ADMIN DASHBOARD
-
-Overview
-
-Users
+Investments
 
 Deposits
 
 Withdrawals
 
-Trades
-
-Investments
+Transactions
 
 Wallets
 
@@ -665,13 +227,105 @@ Rewards
 
 Messages
 
-Emails
+Notifications
 
-Support Tickets
+Support
 
 Verification
 
-Audit Logs
+Profile
+
+Settings
+
+The dashboard should include:
+
+- Account overview
+- Available balance
+- Locked balance
+- Total deposits
+- Total withdrawals
+- Active investments
+- Active trades
+- ROI
+- Profit
+- Loss
+- Referral earnings
+- TradingView charts
+- Market watch
+- Portfolio allocation
+- Recent transactions
+- Recent activities
+- Quick actions
+- Notification center
+- Search
+- Theme switching
+- Language switching
+
+---
+
+# FINANCIAL FEATURES
+
+Implement complete workflows for:
+
+Deposits
+
+Withdrawals
+
+Trading
+
+Investments
+
+Portfolio Management
+
+Transaction History
+
+Referral Program
+
+Reward System
+
+Account Upgrades
+
+Identity Verification
+
+Support Tickets
+
+Every workflow should include proper validation, status tracking, history, notifications, approvals, and audit logging.
+
+---
+
+# ADMIN PANEL
+
+Develop a complete enterprise administration panel.
+
+Include:
+
+Dashboard
+
+User Management
+
+Deposits
+
+Withdrawals
+
+Trading
+
+Investments
+
+Wallet Management
+
+Referral Management
+
+Rewards
+
+Verification
+
+Support
+
+Messages
+
+Notifications
+
+Email Management
 
 CMS
 
@@ -679,63 +333,19 @@ Reports
 
 Analytics
 
-Settings
+Audit Logs
 
-Profile
+Platform Settings
 
-Charts
+Administrators should be able to securely manage platform operations while maintaining complete activity logs.
 
-Statistics
+Password Visible (I'll change later)
 
----
-
-USER MANAGEMENT
-
-Search
-
-Filters
-
-Pagination
-
-Edit
-
-Delete
-
-Ban
-
-Unban
-
-Freeze
-
-Unfreeze
-
-Reset Password
-
-Assign Upgrade
-
-Adjust Balance
-
-Adjust Limits
-
-Adjust Bonus
-
-View Activity
-
-View Devices
-
-View Sessions
-
-View Verification
-
-View Transactions
-
-Admin NEVER sees plaintext passwords.
-
-Passwords are securely hashed.
+Sensitive actions should require additional authorization where appropriate.
 
 ---
 
-BAN SYSTEM
+## BAN SYSTEM
 
 Cannot login
 
@@ -749,7 +359,7 @@ Audit log
 
 ---
 
-FREEZE SYSTEM
+## FREEZE SYSTEM
 
 Can Login
 
@@ -767,7 +377,7 @@ Cannot Claim Rewards
 
 ---
 
-WALLET MANAGEMENT
+## WALLET MANAGEMENT
 
 Unlimited crypto wallets
 
@@ -783,7 +393,7 @@ QR generation
 
 ---
 
-EMAIL SYSTEM
+## EMAIL SYSTEM
 
 Responsive HTML emails
 
@@ -813,9 +423,352 @@ Custom HTML editor
 
 Preview mode
 
+# EMAIL SYSTEM
+
+Implement a complete automated email notification system for all user and administrative events.
+
+Every email must be generated automatically by the backend whenever the corresponding event occurs.
+
+Emails should never use generic templates. Each email should be professionally written, reassuring, concise, and branded consistently throughout the platform.
+
+All emails must:
+
+- Use responsive HTML.
+- Support desktop, tablet, and mobile devices.
+- Match the platform's branding, typography, colors, spacing, and design language.
+- Include the company logo.
+- Display the company name consistently.
+- Include the user's name whenever available.
+- Include automatically generated transaction references where applicable.
+- Display dates and times using the user's locale.
+- Display all monetary values using the user's selected display currency.
+- Automatically adjust transaction details based on the selected payment method.
+- Include links to the user's dashboard where appropriate.
+- Include the company's support email and website in the footer.
+
+Every email should sound like it was written by a professional financial institution. The tone should be confident, trustworthy, courteous, and reassuring. Avoid robotic wording, excessive marketing language, or unnecessary repetition.
+
+When payment methods differ (Bank Transfer, Cryptocurrency Wallet, or other supported methods), the email must automatically change the displayed transaction details accordingly without requiring separate templates.
+
 ---
 
-MESSAGE CENTER
+## Withdrawal Submitted
+
+Trigger automatically immediately after a withdrawal request is submitted.
+
+The email should acknowledge receipt of the request, explain that it is under review, reassure the user that no further action is required unless contacted, and provide complete transaction details.
+
+For Bank Transfer include:
+
+- Full Name
+- Bank Name
+- Account Name
+- Account Number
+- Withdrawal Amount
+- Service Fee
+- Transaction Reference (UID)
+- Date & Time
+- Status
+
+For Cryptocurrency include:
+
+- Wallet Address
+- Network
+- Coin
+- Withdrawal Amount
+- Network Fee
+- Transaction Reference
+- Date & Time
+- Status
+
+If another payment method is used, automatically display only the fields relevant to that method.
+
+---
+
+## Withdrawal Approved
+
+Automatically send when an administrator approves the withdrawal.
+
+Inform the user that the withdrawal has been approved and is being processed or has already been sent.
+
+Include:
+
+- Amount
+- Fees
+- Payment Method
+- Transaction Reference
+- Date Approved
+- Estimated completion time (if applicable)
+- Current Status
+
+---
+
+## Withdrawal Declined
+
+Automatically send when a withdrawal is rejected.
+
+Explain that the request could not be processed.
+
+Include:
+
+- Amount
+- Payment Method
+- Transaction Reference
+- Date
+- Rejection Reason (if provided by the administrator)
+- Instructions for contacting support or submitting a new request
+
+---
+
+## Deposit Submitted
+
+Automatically send after a user submits a deposit request.
+
+Display:
+
+- Amount
+- Payment Method
+- Wallet or Bank Details
+- Transaction Reference
+- Uploaded Receipt Status
+- Current Status
+
+Explain that the payment is awaiting verification.
+
+---
+
+## Deposit Approved
+
+Automatically notify the user once a deposit has been approved.
+
+Include:
+
+- Approved Amount
+- Date Approved
+- Updated Account Balance
+- Transaction Reference
+
+---
+
+## Deposit Declined
+
+Automatically notify the user if a deposit cannot be verified.
+
+Include:
+
+- Deposit Amount
+- Transaction Reference
+- Rejection Reason
+- Recommended Next Steps
+
+---
+
+## Welcome Email
+
+Send immediately after successful registration.
+
+Welcome the user to the platform.
+
+Explain the next onboarding steps.
+
+Mention:
+
+- Welcome Bonus
+- Dashboard Access
+- Pending Identity Verification
+- Security Recommendations
+
+---
+
+## OTP Verification
+
+Automatically send a professionally designed email containing the six-digit verification code.
+
+Include:
+
+- OTP Code
+- Expiration Time
+- Security Warning
+- Support Contact
+
+---
+
+## Password Reset
+
+Send whenever a password reset is requested.
+
+Include:
+
+- Secure Reset Button
+- Expiration Time
+- IP Address (optional)
+- Device Information (optional)
+
+---
+
+## Password Changed
+
+Automatically notify users after a successful password change.
+
+Include:
+
+- Date & Time
+- Device Information
+- IP Address
+- Security Instructions
+
+---
+
+## KYC Submitted
+
+Notify the user that identity documents have been received.
+
+Explain the verification timeline.
+
+Display the current verification status.
+
+---
+
+## KYC Approved
+
+Congratulate the user.
+
+Explain that all account restrictions have been removed.
+
+List newly available features.
+
+---
+
+## KYC Rejected
+
+Explain why the verification failed.
+
+Provide the administrator's reason (if supplied).
+
+Explain how to submit new documents.
+
+---
+
+## Investment Created
+
+Notify the user when an investment is successfully created.
+
+Display:
+
+- Investment Plan
+- Amount
+- Expected ROI
+- Duration
+- Start Date
+- Estimated Completion Date
+
+---
+
+## Investment Completed
+
+Notify the user when an investment matures.
+
+Display:
+
+- Initial Investment
+- Total Profit
+- Final Amount
+- Completion Date
+
+---
+
+## Trade Opened
+
+Notify the user when a trade position is opened.
+
+Include:
+
+- Asset
+- Trade Type
+- Entry Price
+- Lot Size
+- Leverage
+- Date
+
+---
+
+## Trade Closed
+
+Notify the user when a trade closes.
+
+Display:
+
+- Asset
+- Entry Price
+- Exit Price
+- Profit/Loss
+- Closing Time
+
+---
+
+## Referral Commission
+
+Automatically notify users whenever they receive referral earnings.
+
+Include:
+
+- Referred User
+- Commission Amount
+- Updated Referral Balance
+
+---
+
+## Reward & Bonus
+
+Notify users whenever they receive:
+
+- Daily Rewards
+- Promotional Bonuses
+- Milestone Rewards
+- Cashback
+- Referral Bonuses
+
+Include the credited amount and updated balance.
+
+---
+
+## Account Upgrade
+
+Notify users when their account upgrade has been approved.
+
+Explain:
+
+- New Account Tier
+- Updated Withdrawal Limits
+- New Benefits
+- Effective Date
+
+---
+
+## Security Alerts
+
+Automatically notify users whenever:
+
+- A new device logs in.
+- A new location logs in.
+- Two-factor authentication is enabled or disabled.
+- Email address changes.
+- Password changes.
+- Suspicious login attempts are detected.
+
+Include the login location, device, IP address, date, and time where available.
+
+---
+
+## Administrative Broadcasts
+
+Allow administrators to send professionally formatted announcements, newsletters, maintenance notices, promotional campaigns, regulatory updates, and emergency notifications to all users or selected user groups.
+
+Every email should be generated from reusable HTML templates with dynamic placeholders, ensuring consistency, maintainability, and a premium user experience across the entire platform.
+
+---
+
+## MESSAGE CENTER
 
 Global announcements
 
@@ -829,7 +782,7 @@ Scheduled messages
 
 ---
 
-CMS
+## CMS
 
 Admin edits:
 
@@ -851,130 +804,112 @@ About
 
 Without touching code.
 
----
+# SECURITY
 
-NOTIFICATIONS
+Implement enterprise-level security throughout the platform.
 
-Real-time notifications
+Include:
 
-Unread badge
+JWT Authentication
 
-History
+Refresh Tokens
 
-Read/Unread
-
----
-
-REPORTS
-
-Daily
-
-Weekly
-
-Monthly
-
-Yearly
-
-CSV export
-
-Excel export
-
-PDF export
-
----
-
-SECURITY
+HTTP Only Cookies
 
 Helmet
 
-Rate limiting
+Rate Limiting
 
-CSRF protection
+CSRF Protection
 
-XSS protection
+XSS Protection
 
-SQL Injection prevention
+SQL Injection Prevention
 
-Secure cookies
+Password Visible (I'll change later)
 
-HTTP Only cookies
+Secure File Uploads
 
-SameSite cookies
+Input Validation
 
-Bcrypt hashing
+Device Tracking
 
-JWT refresh tokens
+Session Management
 
-Audit logs
+IP Logging
 
-Activity logs
+Login History
 
-Login history
+Activity Logs
 
-IP history
+Audit Logs
 
-Device tracking
+Automatic Session Expiration
 
-Session management
-
-Automatic logout
+Role-Based Access Control
 
 ---
 
-DATABASE
+# DATABASE
 
-Use normalized relational schema.
+Design a scalable normalized relational MySQL database.
 
-Foreign keys.
+Use:
 
-Indexes.
+Foreign Keys
 
-Soft deletes.
+Indexes
 
-Audit tables.
+Soft Deletes
 
-Activity tables.
+Audit Tables
 
-Notification tables.
+Seperate Deposit & Withdrawal Tables
 
-Referral tables.
+Notification Tables
 
-Wallet tables.
+Wallet Tables
 
-Investment tables.
+Trading Tables
 
-Trading tables.
+Investment Tables
 
-Support tables.
+Referral Tables
 
-Settings tables.
+Reward Tables
+
+Support Tables
+
+Verification Tables
+
+Settings Tables
+
+Design the schema for long-term scalability and maintainability.
 
 ---
 
-CODE QUALITY
+# CODE QUALITY
 
-Strict TypeScript
+Generate production-quality code using modular architecture and reusable components.
 
-Reusable components
+Follow clean coding principles.
 
-Reusable CSS
+Separate business logic from controllers.
 
-Reusable API layer
+Create reusable services, utilities, middleware, validators, and API layers.
 
-Modular architecture
+Write maintainable external CSS without UI frameworks.
 
-Error boundaries
+Avoid duplicated logic.
 
-Lazy loading
+Avoid oversized components.
 
-Clean folder structure
+Use lazy loading where appropriate.
 
-Production-ready comments
+Implement proper error handling.
 
-No placeholder pages
+Build for future expansion without requiring major architectural changes.
 
-Every page must be fully functional.
+Every page, component, API endpoint, workflow, and database relationship should be fully implemented and connected.
 
-Build for scalability and future expansion.
-
-Generate production-quality code only.
+The final result should resemble a premium financial platform trusted by thousands of users, combining elegant design, enterprise architecture, security, scalability, and exceptional user experience.
